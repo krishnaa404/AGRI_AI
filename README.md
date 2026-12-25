@@ -1,4 +1,4 @@
-# Agri AI — Tomato Leaf Disease Classification
+# Tomato Leaf Disease Detection
 
 A deep learning-based tomato leaf disease classification model using EfficientNetB0, transfer learning, and fine-tuning.
 
@@ -6,7 +6,7 @@ The final model classifies tomato leaf images into four disease categories and a
 
 ## Overview
 
-Agri AI is a computer vision project for classifying tomato leaf diseases from images.
+Tomato Leaf Disease Detection is a computer vision project for classifying tomato leaf diseases from images.
 
 The model uses **EfficientNetB0** with a two-stage training strategy:
 
